@@ -1,0 +1,8 @@
+{
+  "name": "Mabdaati Leen - Mawhiba Prep",
+  "description": "A personalized, interactive learning platform for Mawhiba giftedness test preparation, featuring AI-driven explanations and mistake analysis.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
